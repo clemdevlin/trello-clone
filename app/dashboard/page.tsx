@@ -1,5 +1,6 @@
 "use client";
 
+import { EmptyComponent } from "@/components/empty-component";
 import Navbar from "@/components/navbar";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -274,7 +275,7 @@ export default function DashboardPage() {
 
           {/* Boards Grid/List */}
           {boards.length === 0 ? (
-            <div>No boards yet</div>
+            <EmptyComponent createBoard={handleCreateBoard} />
           ) : viewMode === "grid" ? (
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6">
               {filteredBoards.map((board, key) => (

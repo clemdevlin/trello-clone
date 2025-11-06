@@ -12,7 +12,7 @@ export default async function DashboardLayout({
 
   return (
     <PlanProvider hasProPlan={hasProPlan} hasEnterprisePlan={hasEnterprisePlan}>
-      {children}
+      <main className="max-w-7xl mx-auto">{children}</main>
     </PlanProvider>
   );
 }

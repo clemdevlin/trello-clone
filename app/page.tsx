@@ -66,12 +66,17 @@ export default function HomePage() {
           {!isSignedIn && (
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <SignUpButton>
-                <Button size="lg" className="text-lg px-8">
+                <Button size="lg" className="text-lg px-8 cursor-pointer">
                   Start for free
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </Button>
               </SignUpButton>
-              <Button variant="outline" size="lg" className="text-lg px-8">
+              <Button
+                variant="outline"
+                size="lg"
+                disabled
+                className="text-lg px-8 cursor-none"
+              >
                 Watch demo
               </Button>
             </div>
@@ -125,7 +130,11 @@ export default function HomePage() {
 
           {!isSignedIn && (
             <SignUpButton>
-              <Button size="lg" variant="secondary" className="text-lg px-8">
+              <Button
+                size="lg"
+                variant="secondary"
+                className="text-lg px-8 cursor-pointer"
+              >
                 Start your free trial
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Button>
@@ -140,10 +149,10 @@ export default function HomePage() {
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="flex items-center space-x-2 mb-4 md:mb-0">
               <Trello className="h-6 w-6 text-blue-400" />
-              <span className="text-xl font-bold">TrelloClone</span>
+              <span className="text-xl font-bold">Plana</span>
             </div>
             <div className="flex items-center space-x-6 text-sm text-gray-400">
-              <span>© 2024 TrelloClone. All rights reserved.</span>
+              <span>© 2025 Plana. All rights reserved.</span>
               <span>Built with Next.js & Clerk</span>
             </div>
           </div>

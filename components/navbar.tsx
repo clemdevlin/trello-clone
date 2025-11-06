@@ -12,6 +12,7 @@ import { Button } from "./ui/button";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Badge } from "./ui/badge";
+import Image from "next/image";
 
 interface Props {
   boardTitle?: string;
@@ -39,7 +40,7 @@ export default function Navbar({
           <div className="flex items-center space-x-2">
             <Trello className="h-6 w-6 sm:h-8 sm:w-8 text-blue-600" />
             <span className="text-xl sm:text-2xl font-bold text-gray-900">
-              Trello Clone
+              Plana
             </span>
           </div>
 
@@ -121,7 +122,7 @@ export default function Navbar({
         <div className="flex items-center space-x-2">
           <Trello className="h-6 w-6 sm:h-8 sm:w-8 text-blue-600" />
           <span className="text-xl sm:text-2xl font-bold text-gray-900">
-            Trello Clone
+            Plana
           </span>
         </div>
 
@@ -132,7 +133,7 @@ export default function Navbar({
                 Welcome, {user.firstName ?? user.emailAddresses[0].emailAddress}
               </span>
               <Link href="/dashboard">
-                <Button size="sm" className="text-xs sm:text-sm">
+                <Button size="sm" className="text-xs sm:text-sm cursor-pointer">
                   Go to Dashboard <ArrowRight />
                 </Button>
               </Link>
@@ -143,7 +144,7 @@ export default function Navbar({
                 <Button
                   variant="ghost"
                   size="sm"
-                  className="text-xs sm:text-sm"
+                  className="text-xs sm:text-sm cursor-pointer"
                 >
                   Sign In
                 </Button>
